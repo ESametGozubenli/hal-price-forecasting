@@ -1,0 +1,102 @@
+{
+  "daily_min": {
+    "id": "daily_min",
+    "kind": "regression",
+    "path": "regression/models/final_e0_ml/deployment/daily-minimum/pipeline.joblib",
+    "sha256": "d7b244cf634b1dde60a79ebe744292e948c620b2c32987f62da7925c442be264",
+    "bytes": 52365,
+    "algorithm": "lightgbm",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "daily_max": {
+    "id": "daily_max",
+    "kind": "regression",
+    "path": "regression/models/external_fx/deployment/daily-maximum/pipeline.joblib",
+    "sha256": "fd13f085deeeee6101d5dba408fb5d8e1f8b8905e5d76b7a2bb7c373915056d7",
+    "bytes": 49829,
+    "algorithm": "lightgbm",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "weekly_min": {
+    "id": "weekly_min",
+    "kind": "regression",
+    "path": "regression/models/final_e0_ml/deployment/weekly-minimum/pipeline.joblib",
+    "sha256": "a57f47d9da6074692d0b9aabea0d5132df50c4174e208fce4c2d42ca5b02df99",
+    "bytes": 75225,
+    "algorithm": "lightgbm",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "weekly_max": {
+    "id": "weekly_max",
+    "kind": "regression",
+    "path": "regression/models/final_e0_ml/deployment/weekly-maximum/pipeline.joblib",
+    "sha256": "794b76fc7a03166ab1c93e3f5fb34da7e17dc41f887c42dcbaf35a6d655d3b7e",
+    "bytes": 72250,
+    "algorithm": "lightgbm",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "monthly_min": {
+    "id": "monthly_min",
+    "kind": "regression",
+    "path": "regression/models/external_fx/deployment/monthly-minimum/pipeline.joblib",
+    "sha256": "7415c262eb59c3360d0b375a67925d13ba779179531810762c046efc7ada94bf",
+    "bytes": 155583,
+    "algorithm": "lightgbm",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "monthly_max": {
+    "id": "monthly_max",
+    "kind": "regression",
+    "path": "regression/models/external_fx/deployment/monthly-maximum/pipeline.joblib",
+    "sha256": "1e77f8cc289dbdd96c1c9b98c7943f1e0687b17488dda8db6da9392a0d93f7a0",
+    "bytes": 1420890,
+    "algorithm": "catboost",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "short_term_direction": {
+    "id": "short_term_direction",
+    "kind": "classification",
+    "path": "classification/models/final_classification/deployment/short_term/pipeline.joblib",
+    "sha256": "e6883e1941c7bc5fcde0a1700b99cc199b54024ae688bfa66e80b1811b4b80d1",
+    "bytes": 21648,
+    "algorithm": "catboost",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "monthly_direction": {
+    "id": "monthly_direction",
+    "kind": "classification",
+    "path": "classification/models/final_classification/deployment/monthly/pipeline.joblib",
+    "sha256": "ae07da5c04ef77a2a835bfc73d96ddc40e75aaac2f8b66fbcbb2ce8601903fda",
+    "bytes": 20213,
+    "algorithm": "logistic",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "weekly_direction": {
+    "id": "weekly_direction",
+    "kind": "classification",
+    "path": "classification/models/final_classification/deployment/weekly/pipeline.joblib",
+    "sha256": "b51ccf288dcbd6f1424639906da3ca2279438aaed3647989f62eaeb200f0eb0e",
+    "bytes": 143952,
+    "algorithm": "catboost",
+    "role": "DEPLOYMENT",
+    "local_sha256_verified": true
+  },
+  "cluster_lookup": {
+    "id": "cluster_lookup",
+    "kind": "clustering",
+    "path": "clustering\\models\\final\\kmeans_model.joblib",
+    "sha256": "91bacb1342689052679bd9fc71c27d3dff230063d6b051fa3c7da583f076b4e7",
+    "bytes": 1199,
+    "algorithm": "KMeans",
+    "role": "CLUSTER_LOOKUP",
+    "local_sha256_verified": true
+  }
+}

@@ -1,0 +1,287 @@
+{
+  "version": "6.2.0",
+  "seed": 42,
+  "models": {
+    "linear": {
+      "n_jobs": 1,
+      "device": "cpu",
+      "preprocessing": {
+        "scale_numeric": true,
+        "sparse": true
+      },
+      "regression": {
+        "fit_intercept": true,
+        "positive": false
+      },
+      "tuning": [],
+      "pilot": {}
+    },
+    "logistic": {
+      "n_jobs": 1,
+      "device": "cpu",
+      "preprocessing": {
+        "scale_numeric": true,
+        "sparse": true
+      },
+      "classification": {
+        "solver": "saga",
+        "C": 1.0,
+        "l1_ratio": 0.0,
+        "max_iter": 500,
+        "tol": 0.001,
+        "fit_intercept": true,
+        "class_weight": null
+      },
+      "tuning": [
+        {
+          "C": 0.1
+        },
+        {
+          "C": 10.0
+        }
+      ],
+      "pilot": {}
+    },
+    "random_forest": {
+      "n_jobs": 4,
+      "device": "cpu",
+      "common": {
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_split": 20,
+        "min_samples_leaf": 10,
+        "max_features": 0.7,
+        "bootstrap": true,
+        "max_samples": 0.7
+      },
+      "regression": {
+        "criterion": "squared_error"
+      },
+      "classification": {
+        "criterion": "gini",
+        "class_weight": null
+      },
+      "tuning": [
+        {
+          "n_estimators": 100,
+          "max_depth": 12,
+          "min_samples_leaf": 20
+        },
+        {
+          "n_estimators": 200,
+          "max_depth": 16,
+          "min_samples_leaf": 10
+        },
+        {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 5
+        }
+      ],
+      "pilot": {
+        "n_estimators": 20
+      }
+    },
+    "extra_trees": {
+      "n_jobs": 4,
+      "device": "cpu",
+      "common": {
+        "n_estimators": 150,
+        "max_depth": 16,
+        "min_samples_split": 20,
+        "min_samples_leaf": 10,
+        "max_features": 0.7,
+        "bootstrap": false
+      },
+      "regression": {
+        "criterion": "squared_error"
+      },
+      "classification": {
+        "criterion": "gini",
+        "class_weight": null
+      },
+      "tuning": [
+        {
+          "n_estimators": 100,
+          "max_depth": 12,
+          "min_samples_leaf": 20
+        },
+        {
+          "n_estimators": 200,
+          "max_depth": 16,
+          "min_samples_leaf": 10
+        },
+        {
+          "n_estimators": 200,
+          "max_depth": 20,
+          "min_samples_leaf": 5
+        }
+      ],
+      "pilot": {
+        "n_estimators": 20
+      }
+    },
+    "xgboost": {
+      "n_jobs": 4,
+      "device": "cuda:0",
+      "fallback": "cpu",
+      "common": {
+        "n_estimators": 500,
+        "learning_rate": 0.05,
+        "max_depth": 6,
+        "min_child_weight": 5,
+        "subsample": 0.8,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "gamma": 0,
+        "max_bin": 256
+      },
+      "devices": {
+        "cpu": {
+          "tree_method": "hist"
+        },
+        "cuda:0": {
+          "tree_method": "hist"
+        }
+      },
+      "regression": {
+        "objective": "reg:squarederror",
+        "eval_metric": "mae"
+      },
+      "classification": {
+        "objective": "multi:softprob",
+        "num_class": 3,
+        "eval_metric": "mlogloss"
+      },
+      "tuning": [
+        {
+          "n_estimators": 400,
+          "learning_rate": 0.07,
+          "max_depth": 5
+        },
+        {
+          "n_estimators": 750,
+          "learning_rate": 0.03,
+          "max_depth": 6
+        },
+        {
+          "n_estimators": 500,
+          "learning_rate": 0.05,
+          "max_depth": 8
+        }
+      ],
+      "pilot": {
+        "n_estimators": 30
+      }
+    },
+    "lightgbm": {
+      "n_jobs": 8,
+      "device": "cpu",
+      "common": {
+        "n_estimators": 500,
+        "learning_rate": 0.05,
+        "num_leaves": 31,
+        "max_depth": 8,
+        "min_child_samples": 50,
+        "subsample": 0.8,
+        "subsample_freq": 1,
+        "colsample_bytree": 0.8,
+        "reg_alpha": 0.1,
+        "reg_lambda": 1.0,
+        "max_bin": 255
+      },
+      "regression": {
+        "objective": "regression",
+        "metric": "mae"
+      },
+      "classification": {
+        "objective": "multiclass",
+        "num_class": 3,
+        "metric": "multi_logloss"
+      },
+      "tuning": [
+        {
+          "n_estimators": 400,
+          "learning_rate": 0.07,
+          "num_leaves": 15,
+          "max_depth": 6,
+          "min_child_samples": 100
+        },
+        {
+          "n_estimators": 750,
+          "learning_rate": 0.03,
+          "num_leaves": 31,
+          "max_depth": 8,
+          "min_child_samples": 50
+        },
+        {
+          "n_estimators": 500,
+          "learning_rate": 0.05,
+          "num_leaves": 63,
+          "max_depth": 10,
+          "min_child_samples": 30
+        }
+      ],
+      "pilot": {
+        "n_estimators": 30
+      }
+    },
+    "catboost": {
+      "n_jobs": 4,
+      "device": "cuda:0",
+      "fallback": "cpu",
+      "common": {
+        "iterations": 500,
+        "learning_rate": 0.05,
+        "depth": 6,
+        "l2_leaf_reg": 3,
+        "random_strength": 1,
+        "bootstrap_type": "Bayesian",
+        "bagging_temperature": 1,
+        "border_count": 128
+      },
+      "regression": {
+        "loss_function": "RMSE",
+        "eval_metric": "MAE"
+      },
+      "classification": {
+        "loss_function": "MultiClass",
+        "eval_metric": "MultiClass"
+      },
+      "tuning": [
+        {
+          "iterations": 400,
+          "learning_rate": 0.07,
+          "depth": 5
+        },
+        {
+          "iterations": 750,
+          "learning_rate": 0.03,
+          "depth": 6
+        },
+        {
+          "iterations": 500,
+          "learning_rate": 0.05,
+          "depth": 8
+        }
+      ],
+      "pilot": {
+        "iterations": 30
+      }
+    }
+  },
+  "early_stopping": {
+    "patience": 50,
+    "calendar_fraction": 0.1,
+    "fallback_iterations": 500
+  },
+  "resources": {
+    "min_available_ram_gib": 4,
+    "min_free_disk_gib": 5,
+    "min_free_vram_mib": 1024
+  },
+  "intervals": {
+    "monthly_min_calibration_rows": 100
+  }
+}

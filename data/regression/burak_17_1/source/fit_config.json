@@ -1,0 +1,116 @@
+{
+  "daily": {
+    "final_validation": {
+      "model_fit_date": "2024-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "split"
+    },
+    "test_refit": {
+      "model_fit_date": "2025-10-26",
+      "fit_memberships": [
+        "train",
+        "validation"
+      ],
+      "membership_column": "split"
+    },
+    "cv_fold_1": {
+      "model_fit_date": "2021-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_1"
+    },
+    "cv_fold_2": {
+      "model_fit_date": "2022-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_2"
+    },
+    "cv_fold_3": {
+      "model_fit_date": "2023-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_3"
+    }
+  },
+  "weekly": {
+    "final_validation": {
+      "model_fit_date": "2024-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "split"
+    },
+    "test_refit": {
+      "model_fit_date": "2025-10-26",
+      "fit_memberships": [
+        "train",
+        "validation"
+      ],
+      "membership_column": "split"
+    },
+    "cv_fold_1": {
+      "model_fit_date": "2021-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_1"
+    },
+    "cv_fold_2": {
+      "model_fit_date": "2022-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_2"
+    },
+    "cv_fold_3": {
+      "model_fit_date": "2023-10-26",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_3"
+    }
+  },
+  "monthly": {
+    "final_validation": {
+      "model_fit_date": "2024-05-01",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "split"
+    },
+    "test_refit": {
+      "model_fit_date": "2025-05-01",
+      "fit_memberships": [
+        "train",
+        "validation"
+      ],
+      "membership_column": "split"
+    },
+    "cv_fold_1": {
+      "model_fit_date": "2021-05-01",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_1"
+    },
+    "cv_fold_2": {
+      "model_fit_date": "2022-05-01",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_2"
+    },
+    "cv_fold_3": {
+      "model_fit_date": "2023-05-01",
+      "fit_memberships": [
+        "train"
+      ],
+      "membership_column": "cv_fold_3"
+    }
+  }
+}

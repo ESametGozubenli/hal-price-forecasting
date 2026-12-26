@@ -1,0 +1,519 @@
+{
+  "resolution": "monthly",
+  "tasks": {
+    "regression": {
+      "status": "approved",
+      "dataset_sha256": "5d79841b1369d3a85aabd660c7255882e7bbc9fd5b12d4c4d45fcb50afab8d46",
+      "feature_allowlist": [
+        "reference_year",
+        "reference_month_number",
+        "reference_month_sin",
+        "reference_month_cos",
+        "series_id",
+        "category",
+        "months_observed_3m",
+        "observation_count_3m",
+        "coverage_3m",
+        "months_observed_6m",
+        "observation_count_6m",
+        "coverage_6m",
+        "months_observed_12m",
+        "observation_count_12m",
+        "coverage_12m",
+        "min_month_lag_1",
+        "min_month_lag_2",
+        "min_month_lag_3",
+        "min_month_lag_6",
+        "min_month_lag_12",
+        "min_month_lag_24",
+        "min_month_roll_mean_3",
+        "min_month_roll_std_3",
+        "min_month_roll_min_3",
+        "min_month_roll_max_3",
+        "min_month_roll_mean_6",
+        "min_month_roll_std_6",
+        "min_month_roll_min_6",
+        "min_month_roll_max_6",
+        "min_month_roll_mean_12",
+        "min_month_roll_std_12",
+        "min_month_roll_min_12",
+        "min_month_roll_max_12",
+        "min_month_change_1m_pct",
+        "min_month_change_3m_pct",
+        "min_month_change_6m_pct",
+        "min_month_change_12m_pct",
+        "max_month_lag_1",
+        "max_month_lag_2",
+        "max_month_lag_3",
+        "max_month_lag_6",
+        "max_month_lag_12",
+        "max_month_lag_24",
+        "max_month_roll_mean_3",
+        "max_month_roll_std_3",
+        "max_month_roll_min_3",
+        "max_month_roll_max_3",
+        "max_month_roll_mean_6",
+        "max_month_roll_std_6",
+        "max_month_roll_min_6",
+        "max_month_roll_max_6",
+        "max_month_roll_mean_12",
+        "max_month_roll_std_12",
+        "max_month_roll_min_12",
+        "max_month_roll_max_12",
+        "max_month_change_1m_pct",
+        "max_month_change_3m_pct",
+        "max_month_change_6m_pct",
+        "max_month_change_12m_pct",
+        "mid_month_lag_1",
+        "mid_month_lag_2",
+        "mid_month_lag_3",
+        "mid_month_lag_6",
+        "mid_month_lag_12",
+        "mid_month_lag_24",
+        "mid_month_roll_mean_3",
+        "mid_month_roll_std_3",
+        "mid_month_roll_min_3",
+        "mid_month_roll_max_3",
+        "mid_month_roll_mean_6",
+        "mid_month_roll_std_6",
+        "mid_month_roll_min_6",
+        "mid_month_roll_max_6",
+        "mid_month_roll_mean_12",
+        "mid_month_roll_std_12",
+        "mid_month_roll_min_12",
+        "mid_month_roll_max_12",
+        "mid_month_change_1m_pct",
+        "mid_month_change_3m_pct",
+        "mid_month_change_6m_pct",
+        "mid_month_change_12m_pct",
+        "days_since_last_record",
+        "last_min_price",
+        "last_max_price",
+        "last_mid_price",
+        "relative_price_spread",
+        "record_count_7d",
+        "record_count_14d",
+        "record_count_30d",
+        "horizon",
+        "target_month_number",
+        "target_weekday",
+        "target_iso_week",
+        "target_year",
+        "min_target_month_1y_ago",
+        "max_target_month_1y_ago",
+        "mid_target_month_1y_ago",
+        "min_target_month_2y_ago",
+        "max_target_month_2y_ago",
+        "mid_target_month_2y_ago"
+      ],
+      "numeric_features": [
+        "reference_year",
+        "reference_month_number",
+        "reference_month_sin",
+        "reference_month_cos",
+        "months_observed_3m",
+        "observation_count_3m",
+        "coverage_3m",
+        "months_observed_6m",
+        "observation_count_6m",
+        "coverage_6m",
+        "months_observed_12m",
+        "observation_count_12m",
+        "coverage_12m",
+        "min_month_lag_1",
+        "min_month_lag_2",
+        "min_month_lag_3",
+        "min_month_lag_6",
+        "min_month_lag_12",
+        "min_month_lag_24",
+        "min_month_roll_mean_3",
+        "min_month_roll_std_3",
+        "min_month_roll_min_3",
+        "min_month_roll_max_3",
+        "min_month_roll_mean_6",
+        "min_month_roll_std_6",
+        "min_month_roll_min_6",
+        "min_month_roll_max_6",
+        "min_month_roll_mean_12",
+        "min_month_roll_std_12",
+        "min_month_roll_min_12",
+        "min_month_roll_max_12",
+        "min_month_change_1m_pct",
+        "min_month_change_3m_pct",
+        "min_month_change_6m_pct",
+        "min_month_change_12m_pct",
+        "max_month_lag_1",
+        "max_month_lag_2",
+        "max_month_lag_3",
+        "max_month_lag_6",
+        "max_month_lag_12",
+        "max_month_lag_24",
+        "max_month_roll_mean_3",
+        "max_month_roll_std_3",
+        "max_month_roll_min_3",
+        "max_month_roll_max_3",
+        "max_month_roll_mean_6",
+        "max_month_roll_std_6",
+        "max_month_roll_min_6",
+        "max_month_roll_max_6",
+        "max_month_roll_mean_12",
+        "max_month_roll_std_12",
+        "max_month_roll_min_12",
+        "max_month_roll_max_12",
+        "max_month_change_1m_pct",
+        "max_month_change_3m_pct",
+        "max_month_change_6m_pct",
+        "max_month_change_12m_pct",
+        "mid_month_lag_1",
+        "mid_month_lag_2",
+        "mid_month_lag_3",
+        "mid_month_lag_6",
+        "mid_month_lag_12",
+        "mid_month_lag_24",
+        "mid_month_roll_mean_3",
+        "mid_month_roll_std_3",
+        "mid_month_roll_min_3",
+        "mid_month_roll_max_3",
+        "mid_month_roll_mean_6",
+        "mid_month_roll_std_6",
+        "mid_month_roll_min_6",
+        "mid_month_roll_max_6",
+        "mid_month_roll_mean_12",
+        "mid_month_roll_std_12",
+        "mid_month_roll_min_12",
+        "mid_month_roll_max_12",
+        "mid_month_change_1m_pct",
+        "mid_month_change_3m_pct",
+        "mid_month_change_6m_pct",
+        "mid_month_change_12m_pct",
+        "days_since_last_record",
+        "last_min_price",
+        "last_max_price",
+        "last_mid_price",
+        "relative_price_spread",
+        "record_count_7d",
+        "record_count_14d",
+        "record_count_30d",
+        "horizon",
+        "target_month_number",
+        "target_weekday",
+        "target_iso_week",
+        "target_year",
+        "min_target_month_1y_ago",
+        "max_target_month_1y_ago",
+        "mid_target_month_1y_ago",
+        "min_target_month_2y_ago",
+        "max_target_month_2y_ago",
+        "mid_target_month_2y_ago"
+      ],
+      "categorical_features": [
+        "series_id",
+        "category"
+      ],
+      "window_policy": "horizon",
+      "external_experiments": {
+        "E0": {
+          "status": "eligible",
+          "conceptual_variables": [],
+          "feature_availability": {},
+          "source_version": null
+        },
+        "E1": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "USD",
+            "EUR"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E2": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E3": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E4": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "TÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E5": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin",
+            "TÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E6": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Hava"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E7": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Tarım-GFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E8": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Tarım-ÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E9": {
+          "status": "alias",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null,
+          "alias_of": "E3"
+        }
+      },
+      "final_selection_approved": false,
+      "data_contract": {
+        "status": "approved",
+        "version": "burak-17.1",
+        "common_source_sha256": "4df9e2451e5024358b0f86c7a28dca2e8631c0e42a572c6c758267a78a935632",
+        "counterpart_source_sha256": null,
+        "eligibility_columns": {
+          "target_days": "target_observation_count",
+          "target_sections": "target_observed_sections"
+        },
+        "membership_columns": {
+          "fold_1": "member_fold_1",
+          "fold_2": "member_fold_2",
+          "fold_3": "member_fold_3",
+          "validation": "member_validation",
+          "final_test": "member_final_test"
+        },
+        "hal_source_sha256": "2183a68d76773e2fc632b04980271facc196f85485eda88bde4570192121f4fe",
+        "monthly_origin_policy": "include_origin_month_on_first_day"
+      },
+      "eligibility": {
+        "target_coverage": 0.4,
+        "different_sections": 3,
+        "alternatives": [
+          0.3,
+          0.5,
+          0.6
+        ],
+        "require_reference": false,
+        "round": "ceil"
+      }
+    },
+    "classification": {
+      "status": "pending_delivery",
+      "dataset_sha256": null,
+      "feature_allowlist": null,
+      "numeric_features": null,
+      "categorical_features": null,
+      "window_policy": "horizon",
+      "external_experiments": {
+        "E0": {
+          "status": "eligible",
+          "conceptual_variables": [],
+          "feature_availability": {},
+          "source_version": null
+        },
+        "E1": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "USD",
+            "EUR"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E2": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E3": {
+          "status": "conditional",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E4": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "TÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E5": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin",
+            "TÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E6": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Hava"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E7": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Tarım-GFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E8": {
+          "status": "disabled",
+          "conceptual_variables": [
+            "Tarım-ÜFE"
+          ],
+          "feature_availability": null,
+          "source_version": null
+        },
+        "E9": {
+          "status": "alias",
+          "conceptual_variables": [
+            "USD",
+            "EUR",
+            "Motorin"
+          ],
+          "feature_availability": null,
+          "source_version": null,
+          "alias_of": "E3"
+        }
+      },
+      "final_selection_approved": false,
+      "data_contract": {
+        "status": "pending_delivery",
+        "version": null,
+        "common_source_sha256": null,
+        "counterpart_source_sha256": null,
+        "eligibility_columns": null,
+        "membership_columns": null,
+        "hal_source_sha256": null
+      },
+      "eligibility": {
+        "target_coverage": 0.4,
+        "different_sections": 3,
+        "alternatives": [
+          0.3,
+          0.5,
+          0.6
+        ],
+        "require_reference": true,
+        "round": "ceil"
+      }
+    }
+  },
+  "date_policy": {
+    "status": "approved",
+    "folds": [
+      {
+        "name": "fold_1",
+        "train_start": "2016-02-01",
+        "train_end": "2021-09-30",
+        "eval_start": "2021-10-01",
+        "eval_end": "2022-09-30",
+        "cutoff": "2021-05-01"
+      },
+      {
+        "name": "fold_2",
+        "train_start": "2016-02-01",
+        "train_end": "2022-09-30",
+        "eval_start": "2022-10-01",
+        "eval_end": "2023-09-30",
+        "cutoff": "2022-05-01"
+      },
+      {
+        "name": "fold_3",
+        "train_start": "2016-02-01",
+        "train_end": "2023-09-30",
+        "eval_start": "2023-10-01",
+        "eval_end": "2024-09-30",
+        "cutoff": "2023-05-01"
+      }
+    ],
+    "validation": {
+      "name": "validation",
+      "train_start": "2016-02-01",
+      "train_end": "2024-09-30",
+      "eval_start": "2024-10-01",
+      "eval_end": "2025-09-30",
+      "cutoff": "2024-05-01"
+    },
+    "final_test": {
+      "name": "final_test",
+      "train_start": "2016-02-01",
+      "train_end": "2025-09-30",
+      "eval_start": "2025-10-01",
+      "eval_end": "2026-09-30",
+      "cutoff": "2025-05-01"
+    },
+    "excluded_partial_source_months": [
+      "2016-01",
+      "2026-10"
+    ],
+    "extra_evaluation": "full_6_months"
+  },
+  "classification": {
+    "status": "approved",
+    "threshold": "0.05",
+    "reference": "last_completed_accessible_month",
+    "alternatives": [
+      "0.03",
+      "0.10"
+    ]
+  },
+  "availability": {
+    "timezone": "Europe/Istanbul",
+    "origin_time": "00:00",
+    "calendar_day_lag": 1,
+    "historical_publication_hours_verified": false
+  }
+}

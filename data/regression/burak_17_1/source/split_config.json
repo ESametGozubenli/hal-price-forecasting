@@ -1,0 +1,173 @@
+{
+  "forecast_cutoff": "00:00 Europe/Istanbul",
+  "+1_calendar_day": true,
+  "sections": {
+    "daily": [
+      [
+        "train",
+        "2016-01-04",
+        "2024-10-26"
+      ],
+      [
+        "validation",
+        "2024-10-27",
+        "2025-10-26"
+      ],
+      [
+        "test",
+        "2025-10-27",
+        "2026-10-26"
+      ]
+    ],
+    "weekly": [
+      [
+        "train",
+        "2016-01-04",
+        "2024-10-26"
+      ],
+      [
+        "validation",
+        "2024-10-27",
+        "2025-10-26"
+      ],
+      [
+        "test",
+        "2025-10-27",
+        "2026-10-26"
+      ]
+    ],
+    "monthly": [
+      [
+        "train",
+        "2016-02-01",
+        "2024-09-30"
+      ],
+      [
+        "validation",
+        "2024-10-01",
+        "2025-09-30"
+      ],
+      [
+        "test",
+        "2025-10-01",
+        "2026-09-30"
+      ]
+    ]
+  },
+  "cv": {
+    "daily": [
+      [
+        "2016-01-04",
+        "2021-10-26",
+        "2021-10-27",
+        "2022-10-26"
+      ],
+      [
+        "2016-01-04",
+        "2022-10-26",
+        "2022-10-27",
+        "2023-10-26"
+      ],
+      [
+        "2016-01-04",
+        "2023-10-26",
+        "2023-10-27",
+        "2024-10-26"
+      ]
+    ],
+    "weekly": [
+      [
+        "2016-01-04",
+        "2021-10-26",
+        "2021-10-27",
+        "2022-10-26"
+      ],
+      [
+        "2016-01-04",
+        "2022-10-26",
+        "2022-10-27",
+        "2023-10-26"
+      ],
+      [
+        "2016-01-04",
+        "2023-10-26",
+        "2023-10-27",
+        "2024-10-26"
+      ]
+    ],
+    "monthly": [
+      [
+        "2016-02-01",
+        "2021-09-30",
+        "2021-10-01",
+        "2022-09-30"
+      ],
+      [
+        "2016-02-01",
+        "2022-09-30",
+        "2022-10-01",
+        "2023-09-30"
+      ],
+      [
+        "2016-02-01",
+        "2023-09-30",
+        "2023-10-01",
+        "2024-09-30"
+      ]
+    ]
+  },
+  "test_period_note": "Tarihsel kronolojik test dönemi. Daha önce puanlandı.",
+  "monthly_cutoff": "reference_month is the last completed calendar month; reference_date is the next month's first day at 00:00. Horizon 1 is that new full month.",
+  "window_membership": {
+    "daily": "full_7d",
+    "weekly": "full_28d",
+    "monthly": "per_horizon",
+    "monthly_secondary": "full_six_month"
+  },
+  "quality": {
+    "daily": {
+      "observed_target": true,
+      "first_week_evaluation_minimum": 4
+    },
+    "weekly": {
+      "minimum_days": 4,
+      "alternative_days": [
+        3,
+        5
+      ]
+    },
+    "monthly": {
+      "minimum_calendar_ratio": 0.4,
+      "minimum_sections": 3,
+      "alternative_ratios": [
+        0.3,
+        0.5,
+        0.6
+      ],
+      "rounding": "ceil",
+      "sections": [
+        [
+          1,
+          7
+        ],
+        [
+          8,
+          14
+        ],
+        [
+          15,
+          21
+        ],
+        [
+          22,
+          28
+        ],
+        [
+          29,
+          31
+        ]
+      ]
+    }
+  },
+  "fit_policy": "Earliest eligible evaluation origin per main scope, shared across E0–E3 and sensitivity. Label available at period end +1 day."
+}

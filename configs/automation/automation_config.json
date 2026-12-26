@@ -1,0 +1,9 @@
+{
+  "timeout_seconds": 10,
+  "retries": 1,
+  "backoff_seconds": 1.0,
+  "query_cap_per_source": 4,
+  "lookback_days": 3,
+  "fx_verified_holidays": ["2026-10-28", "2026-10-29"],
+  "schedule": {"09:00":"hal","12:00":"hal","16:00":"collect","19:00":"collect","23:30":"collect","00:30":"update","03:00":"update"}
+}

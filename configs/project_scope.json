@@ -1,0 +1,132 @@
+{
+  "scope_date": "2026-12-02",
+  "systems": {
+    "daily": {
+      "schedule": "next_7_days",
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "classification_horizons": null,
+      "regressions": [
+        "minimum",
+        "maximum"
+      ],
+      "classification": "direction"
+    },
+    "weekly": {
+      "schedule": "4_rolling_7_day_windows",
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "classification_horizons": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "regressions": [
+        "minimum",
+        "maximum"
+      ],
+      "classification": "direction"
+    },
+    "monthly": {
+      "schedule": "next_6_full_calendar_months",
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "classification_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "regressions": [
+        "minimum",
+        "maximum"
+      ],
+      "classification": "direction"
+    }
+  },
+  "model_families": {
+    "regression": 6,
+    "classification": 3,
+    "clustering": 1,
+    "total": 10
+  },
+  "forecast_strategy": "global_direct_multi_step",
+  "midpoint": "(predicted_min + predicted_max) / 2",
+  "clustering": {
+    "status": "complete",
+    "model": "KMeans",
+    "k": 2,
+    "window_years": 5,
+    "shared": true
+  },
+  "pending_decisions": {
+    "weekly_features": "pending",
+    "monthly_features": "pending",
+    "horizon_thresholds": "pending",
+    "weekly_monthly_external_experiments": "conditional_pending_feature_access_verification",
+    "experiment_count": "pending",
+    "regression_postprocessing": "pending",
+    "primary_multi_horizon_aggregation": "pending",
+    "interval_minimum_calibration_samples": "pending",
+    "monthly_origin_contract": "pending_delivery",
+    "data_integration": "pending_delivery"
+  },
+  "source": {
+    "path": "data/common/hal_fiyatlari_clean.csv",
+    "sha256": "2183a68d76773e2fc632b04980271facc196f85485eda88bde4570192121f4fe",
+    "start": "2016-01-04",
+    "end": "2026-10-26",
+    "categories": [
+      "Sebze",
+      "Meyve",
+      "İthal Ürünler"
+    ],
+    "unit": "kg"
+  },
+  "strategy_alignment_date": "2026-12-03",
+  "forecast_consistency": "measure_only_no_reconciliation",
+  "updates": {
+    "daily": "new_daily_data",
+    "weekly": "new_daily_data",
+    "monthly": "new_completed_accessible_month",
+    "retraining": "manual",
+    "model_purposes": [
+      "evaluation",
+      "application"
+    ]
+  },
+  "uncertainty": {
+    "monthly": {
+      "coverage": 0.9,
+      "quantiles": [
+        0.05,
+        0.95
+      ],
+      "sources": [
+        "validation",
+        "out_of_fold"
+      ],
+      "min_samples_per_horizon": null
+    }
+  }
+}

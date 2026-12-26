@@ -1,0 +1,11 @@
+{
+  "os": "Windows-11-10.0.26300-SP0",
+  "executable": ".venv/Scripts/python.exe",
+  "logical_cores": 20,
+  "physical_cores": 14,
+  "ram_total_bytes": 34087772160,
+  "ram_available_bytes": 25375563776,
+  "disk_free_bytes": 241839292416,
+  "vram_total_mib": 8188,
+  "vram_free_mib": 7956
+}

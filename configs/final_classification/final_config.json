@@ -1,0 +1,29 @@
+{
+  "budget_seconds": 3600,
+  "early_stopping": {
+    "calendar_fraction": 0.1,
+    "fallback_iterations": 500,
+    "patience": 50
+  },
+  "estimate_basis": "E0 main-validation CatBoost fits and V2 main-validation weekly CatBoost timings plus feature materialization and reload reserve. Monthly CPU estimate also uses recent V2 1000-iteration fits as conservative reference.",
+  "estimate_seconds": {
+    "data": {
+      "daily": 45,
+      "monthly": 45,
+      "weekly": 110
+    },
+    "deployment": {
+      "daily": 175,
+      "monthly": 450,
+      "weekly": 250
+    },
+    "evaluation": {
+      "daily": 150,
+      "monthly": 390,
+      "weekly": 220
+    }
+  },
+  "goal_minutes": 45,
+  "max_base_fits": 6,
+  "report_reserve_seconds": 240
+}

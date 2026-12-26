@@ -1,0 +1,47 @@
+{
+  "regression": {
+    "linear": {
+      "production_params": null
+    },
+    "random_forest": {
+      "production_params": null
+    },
+    "extra_trees": {
+      "production_params": null
+    },
+    "xgboost": {
+      "production_params": null
+    },
+    "lightgbm": {
+      "production_params": null
+    },
+    "catboost": {
+      "production_params": null
+    }
+  },
+  "classification": {
+    "logistic": {
+      "production_params": null
+    },
+    "random_forest": {
+      "production_params": null
+    },
+    "extra_trees": {
+      "production_params": null
+    },
+    "xgboost": {
+      "production_params": null
+    },
+    "lightgbm": {
+      "production_params": null
+    },
+    "catboost": {
+      "production_params": null
+    }
+  },
+  "class_mapping": {
+    "0": "Düşüş",
+    "1": "Yatay",
+    "2": "Artış"
+  }
+}

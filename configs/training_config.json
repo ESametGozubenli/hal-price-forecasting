@@ -1,0 +1,33 @@
+{
+  "real_training": {
+    "real_training_enabled": false,
+    "data_delivery_verified": false,
+    "strategy_approved": false
+  },
+  "resources": {
+    "default_n_jobs": 1,
+    "device": "cpu",
+    "parallel_execution": "sequential_folds"
+  },
+  "phase": "training_readiness_synthetic_only",
+  "test_period_caveat": "Tarihsel kronolojik test dönemi daha önce puanlandı. Yeni seçimler bu dönemle yapılmaz.",
+  "experiment_order": [
+    "E0",
+    "shortlist_two_per_target",
+    "approved_external_groups",
+    "limited_tuning",
+    "main_validation",
+    "freeze_selection",
+    "chronological_test"
+  ],
+  "task_permissions": {
+    "regression": {
+      "data_delivery_verified": false,
+      "training_enabled": false
+    },
+    "classification": {
+      "data_delivery_verified": false,
+      "training_enabled": false
+    }
+  }
+}

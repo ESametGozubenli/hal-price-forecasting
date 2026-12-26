@@ -1,0 +1,6 @@
+-r requirements-backend.txt
+xgboost==3.4.1
+matplotlib==3.11.2
+seaborn==0.13.2
+pytest==9.2.0
+optuna==4.9.0

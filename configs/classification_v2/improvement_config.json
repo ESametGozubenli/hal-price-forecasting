@@ -1,0 +1,22 @@
+{
+  "version": "classification-v2.1",
+  "budget_seconds": 7200,
+  "report_reserve_seconds": 300,
+  "heartbeat_seconds": 5,
+  "max_base_fits": 44,
+  "max_new_validation_recipes": 2,
+  "decision_grid": {"start_tenths": 5, "end_tenths": 20},
+  "ensemble_alphas": [0.25, 0.5, 0.75],
+  "gain_min": 0.005,
+  "strong_gain": 0.01,
+  "accuracy_alert": 0.03,
+  "max_single_recall_drop": 0.15,
+  "logistic_max_iter": 1000,
+  "optional_soft": true,
+  "optional_tuning": true,
+  "optional_fx": true,
+  "optional_tuning_max_tasks": 2,
+  "optional_tuning_max_trials_per_task": 3,
+  "task_order": ["weekly", "daily", "monthly"],
+  "model_pairs": {"daily": ["catboost", "xgboost"], "weekly": ["catboost", "lightgbm"], "monthly": ["logistic", "catboost"]}
+}

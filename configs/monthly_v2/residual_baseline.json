@@ -1,0 +1,1 @@
+{"maximum": {"common_n": 19514, "cutoff": "2024-05-01", "scores": {"Naive": 7.588565686817293, "Seasonal Naive": 13.051631266564927}, "selected": "Naive"}, "minimum": {"common_n": 19514, "cutoff": "2024-05-01", "scores": {"Naive": 5.786128572560749, "Seasonal Naive": 9.585857509724946}, "selected": "Naive"}}
