@@ -29,7 +29,7 @@ Features include lags, rolling statistics, cyclical calendar values, midpoint an
 | V1 / V2 / V3 | Initial regression comparison / monthly transformations and time weighting / residual and candidate-system development |
 | Academic revision | Ten regression algorithms and 180/180 expanding-window CV folds. Model selection, main validation and retrospective evaluation remain pending. |
 
-E3 and E-COST have incomplete historical first-publication and revision evidence. Their results describe the stated availability assumptions. See the [academic-revision branch](../../tree/academic-revision) for development code and aggregate CV results.
+E3 and E-COST have incomplete historical first-publication and revision evidence. Their results describe the stated availability assumptions. See the [academic-revision branch](https://github.com/ESametGozubenli/hal-price-forecasting/tree/academic-revision) for development code and aggregate CV results.
 
 ## Performance · Verified application release
 
@@ -51,6 +51,8 @@ Each row uses that model’s historical eligible set. On shared samples the mont
 | Monthly direction | Logistic Regression E0 | .4591 | .5761 | .2025 |
 
 Labels use observed midpoint changes of ±3% for short and weekly horizons and ±5% for monthly. Logistic Regression, XGBoost, LightGBM and CatBoost were benchmarked. V2 explored class, soft and decision weights, CatBoost tuning, convergence, ensembles and monthly E-FX. Historical Macro F1 fell relative to main validation.
+
+![Retrospective direction Macro F1 versus Dummy](reports/final_classification/direction_macro_f1.svg)
 
 K-Means covers 35 more volatile and 55 comparatively stable series. DBSCAN, Gaussian mixtures and agglomerative clustering were evaluated with Silhouette, Davies–Bouldin, Calinski–Harabasz and between-window ARI. Size balance, interpretation and stability supported K-Means. PCA was used for visualization. [Evaluation details and scope](docs/MODEL_RESULTS.md)
 

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="780" height="250" viewBox="0 0 780 250" role="img" aria-labelledby="title">
+<title id="title">Direction classification retrospective Macro F1</title>
+<rect width="780" height="250" rx="16" fill="#f6f8fb"/>
+<g fill="#152136" font-family="system-ui, sans-serif">
+<text x="22" y="34" font-size="22" font-weight="700">Direction classification · retrospective Macro F1</text>
+<text x="22" y="60" font-size="14">Model and Dummy classifier on matched eligible samples</text>
+<text x="22" y="102" font-size="14">Daily</text>
+<rect x="130" y="85" width="296.7" height="12" rx="3" fill="#2669ae"/><text x="436.7" y="96" font-size="12">0.4946</text>
+<rect x="130" y="101" width="90.2" height="12" rx="3" fill="#95601c"/><text x="230.2" y="112" font-size="12">0.1504</text>
+<text x="22" y="150" font-size="14">Weekly</text>
+<rect x="130" y="133" width="261.7" height="12" rx="3" fill="#2669ae"/><text x="401.7" y="144" font-size="12">0.4362</text>
+<rect x="130" y="149" width="70.7" height="12" rx="3" fill="#95601c"/><text x="210.7" y="160" font-size="12">0.1178</text>
+<text x="22" y="198" font-size="14">Monthly</text>
+<rect x="130" y="181" width="275.5" height="12" rx="3" fill="#2669ae"/><text x="415.5" y="192" font-size="12">0.4591</text>
+<rect x="130" y="197" width="121.5" height="12" rx="3" fill="#95601c"/><text x="261.5" y="208" font-size="12">0.2025</text>
+<text x="610" y="92" font-size="14" fill="#2669ae">Model</text><text x="610" y="114" font-size="14" fill="#95601c">Dummy</text></g></svg>

@@ -39,9 +39,11 @@ Kurulumda [İngilizce README’deki backend komutlarını](README.md#architectur
 Kod lisansı kararı bekliyor. Veri kaynaklarının ve model paketlerinin koşulları ayrıca ele alınır.
 
 
+![Tarihsel yön Macro F1 ve Dummy karşılaştırması](reports/final_classification/direction_macro_f1.svg)
+
 ## Akademik revizyon ve deney kapsamı
 
-[Akademik revizyon dalı](../../tree/academic-revision), 10 algoritmalı 180/180 genişleyen pencere CV kapsamının kaynak kodunu ve güvenli özet sonuçlarını içerir. Yeni finalist seçimi, ana doğrulama ve tarihsel değerlendirme bekliyor.
+[Akademik revizyon dalı](https://github.com/ESametGozubenli/hal-price-forecasting/tree/academic-revision), 10 algoritmalı 180/180 genişleyen pencere CV kapsamının kaynak kodunu ve güvenli özet sonuçlarını içerir. Yeni finalist seçimi, ana doğrulama ve tarihsel değerlendirme bekliyor.
 
 | Deney | Amaç |
 |---|---|
