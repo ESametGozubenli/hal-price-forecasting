@@ -2,6 +2,22 @@
 
 # HAL Fiyat Tahmini ve İşletme Karar Destek Sistemi
 
+## Akademik revizyon · Tamamlanan geliştirme CV'si
+
+**180/180 regresyon fold'u tamamlandı.** Altı min/maks görevin her birinde 10 algoritma ve üç genişleyen pencere var. Günlük, haftalık ve aylık kapsam 60'ar fold. Haftalık 24 arşiv kaydı doğrulanarak yeniden kullanıldı, 36 fold yeni eğitildi. Yeni model seçimi, ana doğrulama ve retrospektif değerlendirme bekliyor. Çalışan uygulama sürümü [main dalında](https://github.com/ESametGozubenli/hal-price-forecasting/tree/main).
+
+| Model ailesi | E0 adayları |
+|---|---|
+| Doğrusal ve marj tabanlı | Linear Regression, Ridge Regression, LinearSVR |
+| Torbalama ve rastgele ağaçlar | Random Forest, Extra Trees |
+| Gradient boosting | XGBoost, LightGBM, CatBoost |
+| Sinir ağları | PyTorch MLP ve LSTM |
+
+Sınıflandırma revizyonu bekliyor. Kümeleme özellik ve revizyon çalışması Burak koordinasyonunda. Aşağıdaki tarihsel metrikler daha önce doğrulanan uygulama modellerine aittir.
+
+[Geliştirme sonuçları ve grafikler](academic_revision/README.md) · [180 fold'un özet metrikleri](reports/academic_revision/e0_cv_folds.csv)
+
+
 Üç kişilik Makine Öğrenmesi dersi projesi. Halden alım, stok ve maliyet planlaması için TL/kg cinsinden minimum ve maksimum fiyat, bağımsız fiyat yönü ve yeterli geçmişe sahip ürünlerin fiyat davranışı profili üretilir.
 
 - **Fiyat.** Altı global regresyon modeli Direct Multi-Step ile 7 ayrı gün, 4 haftalık ortalama ve 6 aylık ortalama tahmin eder.
@@ -41,7 +57,7 @@ Kod lisansı kararı bekliyor. Veri kaynaklarının ve model paketlerinin koşul
 
 ## Akademik revizyon ve deney kapsamı
 
-[Akademik revizyon dalı](../../tree/academic-revision), 10 algoritmalı 180/180 genişleyen pencere CV kapsamının kaynak kodunu ve güvenli özet sonuçlarını içerir. Yeni finalist seçimi, ana doğrulama ve tarihsel değerlendirme bekliyor.
+[Akademik revizyon dalı](https://github.com/ESametGozubenli/hal-price-forecasting/tree/academic-revision), 10 algoritmalı 180/180 genişleyen pencere CV kapsamının kaynak kodunu ve güvenli özet sonuçlarını içerir. Yeni finalist seçimi, ana doğrulama ve tarihsel değerlendirme bekliyor.
 
 | Deney | Amaç |
 |---|---|

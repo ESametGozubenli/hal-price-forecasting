@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "tree_4_6_8": "PASS",
+    "outer_transform_equivalence": "PASS",
+    "ordered_batch_and_cuda_forward": "PASS"
+  },
+  "enabled": {
+    "threads": true,
+    "cache": true,
+    "batch": true
+  },
+  "jobs": 60
+}

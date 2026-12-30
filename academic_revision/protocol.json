@@ -1,0 +1,101 @@
+{
+  "phase": "A",
+  "real_training_enabled": false,
+  "seed_smoke": 42,
+  "resolutions": {
+    "daily": {
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "classification_horizons": null,
+      "threshold_pct": 3
+    },
+    "weekly": {
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "classification_horizons": [
+        1,
+        2,
+        3,
+        4
+      ],
+      "threshold_pct": 3
+    },
+    "monthly": {
+      "regression_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "classification_horizons": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "threshold_pct": 5
+    }
+  },
+  "nominal_split_file": "data/regression/burak_17_1/source/split_config.json",
+  "fit_cutoff_file": "data/regression/burak_17_1/source/fit_config.json",
+  "selection": {
+    "stages": [
+      "cv",
+      "validation"
+    ],
+    "retrospective_selection": false,
+    "primary_regression": "series_macro_mae",
+    "primary_classification": "macro_f1",
+    "optuna_trials_initial_max": 5,
+    "external_finalists_per_task": 2
+  },
+  "comparisons": {
+    "base_group": "E0",
+    "base_regression_target_protocol": "pending_task_level_freeze",
+    "base_direction": "direct_multiclass",
+    "additional_direction": [
+      "two_stage",
+      "direct_return"
+    ],
+    "external_priority": [
+      "E-FX"
+    ],
+    "external_allowlist_status": "pending_verified_data"
+  },
+  "budget": {
+    "regression_cv": 180,
+    "classification_cv": 81,
+    "external_cv_ceiling": 378,
+    "optuna_cv_ceiling": 270,
+    "one_heavy_gpu_job": true
+  },
+  "devices": {
+    "linear": "cpu",
+    "ridge": "cpu",
+    "logistic": "cpu",
+    "linear_svr": "cpu",
+    "linear_svc": "cpu",
+    "extra_trees": "cpu",
+    "random_forest": "cpu",
+    "xgboost": "cuda:0",
+    "lightgbm": "cpu",
+    "catboost": "cuda:0",
+    "mlp": "cuda:0",
+    "lstm": "cuda:0"
+  }
+}

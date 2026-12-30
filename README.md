@@ -2,6 +2,22 @@
 
 # HAL Price Forecasting & Decision Support System
 
+## Academic revision · Completed development CV
+
+**180/180 regression folds are complete** across 10 algorithms, six min/max resolution tasks and three expanding time windows. Each resolution has 60 completed folds. Weekly results use 24 verified archive folds and 36 new fits. This branch contains development CV results. Revised model selection, main validation and retrospective scoring remain pending. The verified application release remains on [main](https://github.com/ESametGozubenli/hal-price-forecasting/tree/main).
+
+| Model family | E0 candidates |
+|---|---|
+| Linear and margin-based | Linear Regression, Ridge Regression, LinearSVR |
+| Bagged and randomized trees | Random Forest, Extra Trees |
+| Gradient boosting | XGBoost, LightGBM, CatBoost |
+| Neural networks | PyTorch MLP and LSTM |
+
+Classification revisions are pending and clustering feature/revision work is coordinated by Burak. The historical results below describe the previously verified application models.
+
+[Development CV results and charts](academic_revision/README.md) · [180 aggregate fold records](reports/academic_revision/e0_cv_folds.csv)
+
+
 A three-person machine learning course project for wholesale produce purchasing, inventory and cost planning. The system estimates minimum and maximum prices in TL/kg, predicts price direction with separate classifiers, and provides a historical price-behavior profile where the product series has sufficient data.
 
 - **Forecasting.** Six global regressors use direct multi-step targets for seven daily prices, four weekly averages and six monthly averages.
@@ -29,7 +45,7 @@ Features include lags, rolling statistics, cyclical calendar values, midpoint an
 | V1 / V2 / V3 | Initial regression comparison / monthly transformations and time weighting / residual and candidate-system development |
 | Academic revision | Ten regression algorithms and 180/180 expanding-window CV folds. Model selection, main validation and retrospective evaluation remain pending. |
 
-E3 and E-COST have incomplete historical first-publication and revision evidence. Their results describe the stated availability assumptions. See the [academic-revision branch](../../tree/academic-revision) for development code and aggregate CV results.
+E3 and E-COST have incomplete historical first-publication and revision evidence. Their results describe the stated availability assumptions. See the [academic-revision branch](https://github.com/ESametGozubenli/hal-price-forecasting/tree/academic-revision) for development code and aggregate CV results.
 
 ## Performance · Verified application release
 

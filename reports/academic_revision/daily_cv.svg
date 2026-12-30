@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470" role="img" aria-labelledby="title">
+<title id="title">Daily regression CV</title>
+<rect width="900" height="470" rx="16" fill="#f6f8fb"/>
+<g font-family="system-ui, sans-serif" fill="#142033">
+<text x="30" y="38" font-size="25" font-weight="700">Daily regression CV</text>
+<text x="30" y="66" font-size="15">Selection-eligible primary error, TL/kg · three CV folds · lower is better</text>
+<text x="640" y="92" font-size="14" fill="#155aa2">Minimum</text><text x="734" y="92" font-size="14" fill="#8b420a">Maximum</text>
+<text x="30" y="125" font-size="14">catboost</text>
+<rect x="175" y="110" width="241.72" height="9" rx="3" fill="#2669ae"/><text x="424.72" y="119" font-size="12">1.82</text>
+<rect x="175" y="123" width="521.95" height="9" rx="3" fill="#a95516"/><text x="704.95" y="132" font-size="12">3.93</text>
+<text x="30" y="158" font-size="14">extra_trees</text>
+<rect x="175" y="143" width="292.68" height="9" rx="3" fill="#2669ae"/><text x="475.68" y="152" font-size="12">2.21</text>
+<rect x="175" y="156" width="496.65" height="9" rx="3" fill="#a95516"/><text x="679.65" y="165" font-size="12">3.74</text>
+<text x="30" y="191" font-size="14">lightgbm</text>
+<rect x="175" y="176" width="273.14" height="9" rx="3" fill="#2669ae"/><text x="456.14" y="185" font-size="12">2.06</text>
+<rect x="175" y="189" width="503.47" height="9" rx="3" fill="#a95516"/><text x="686.47" y="198" font-size="12">3.79</text>
+<text x="30" y="224" font-size="14">linear</text>
+<rect x="175" y="209" width="209.11" height="9" rx="3" fill="#2669ae"/><text x="392.11" y="218" font-size="12">1.58</text>
+<rect x="175" y="222" width="408.71" height="9" rx="3" fill="#a95516"/><text x="591.71" y="231" font-size="12">3.08</text>
+<text x="30" y="257" font-size="14">linear_svr</text>
+<rect x="175" y="242" width="153.53" height="9" rx="3" fill="#2669ae"/><text x="336.53" y="251" font-size="12">1.16</text>
+<rect x="175" y="255" width="230.13" height="9" rx="3" fill="#a95516"/><text x="413.13" y="264" font-size="12">1.73</text>
+<text x="30" y="290" font-size="14">lstm</text>
+<rect x="175" y="275" width="249.48" height="9" rx="3" fill="#2669ae"/><text x="432.48" y="284" font-size="12">1.88</text>
+<rect x="175" y="288" width="393.49" height="9" rx="3" fill="#a95516"/><text x="576.49" y="297" font-size="12">2.97</text>
+<text x="30" y="323" font-size="14">mlp</text>
+<rect x="175" y="308" width="210.14" height="9" rx="3" fill="#2669ae"/><text x="393.14" y="317" font-size="12">1.58</text>
+<rect x="175" y="321" width="321.21" height="9" rx="3" fill="#a95516"/><text x="504.21" y="330" font-size="12">2.42</text>
+<text x="30" y="356" font-size="14">random_forest</text>
+<rect x="175" y="341" width="314.26" height="9" rx="3" fill="#2669ae"/><text x="497.26" y="350" font-size="12">2.37</text>
+<rect x="175" y="354" width="525.86" height="9" rx="3" fill="#a95516"/><text x="708.86" y="363" font-size="12">3.96</text>
+<text x="30" y="389" font-size="14">ridge</text>
+<rect x="175" y="374" width="204.87" height="9" rx="3" fill="#2669ae"/><text x="387.87" y="383" font-size="12">1.54</text>
+<rect x="175" y="387" width="406.25" height="9" rx="3" fill="#a95516"/><text x="589.25" y="396" font-size="12">3.06</text>
+<text x="30" y="422" font-size="14">xgboost</text>
+<rect x="175" y="407" width="284.01" height="9" rx="3" fill="#2669ae"/><text x="467.01" y="416" font-size="12">2.14</text>
+<rect x="175" y="420" width="483.22" height="9" rx="3" fill="#a95516"/><text x="666.22" y="429" font-size="12">3.64</text>
+</g></svg>
