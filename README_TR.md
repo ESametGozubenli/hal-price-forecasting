@@ -37,3 +37,42 @@ Kurulumda [İngilizce README’deki backend komutlarını](README.md#architectur
 **Ekip.** Ebubekir Samet Gözübenli deney tasarımı, model geliştirme/değerlendirme, tahmin motoru, backend ve otomasyonda çalıştı. Burak ortak veri, özellikler ve kümelemeyi hazırladı. Resul yön etiketleme verisini ve web arayüzünü geliştirdi. [Samet’in GitHub profili](https://github.com/ESametGozubenli)
 
 Kod lisansı kararı bekliyor. Veri kaynaklarının ve model paketlerinin koşulları ayrıca ele alınır.
+
+
+## Akademik revizyon ve deney kapsamı
+
+[Akademik revizyon dalı](../../tree/academic-revision), 10 algoritmalı 180/180 genişleyen pencere CV kapsamının kaynak kodunu ve güvenli özet sonuçlarını içerir. Yeni finalist seçimi, ana doğrulama ve tarihsel değerlendirme bekliyor.
+
+| Deney | Amaç |
+|---|---|
+| E0 / E-FX | Fiyat ve takvim girdileri / USD ve EUR ilavesi |
+| E3 / E-COST | Koşullu motorin / TÜFE ve Tarım-GFE |
+| E-ALL | Aylık minimum için birleşik girdi deneyi. Geliştirme kabul eşiğini geçmedi. |
+| V1–V3 | İlk algoritma kıyası, aylık dönüşümler, residual ve aday sistem geliştirmesi |
+
+E3 ve E-COST için ilk yayın ve revizyon geçmişi eksik. Sonuçlar kullanılan erişilebilirlik varsayımlarına bağlıdır. Akademik CV sonuçları, çalışan sürümün aşağıdaki kaynaklarda belgelenen retrospektif sonuçlarından ayrıdır.
+
+## Performans ve kullanım notları
+
+| Nihai fiyat görevi | MAE | RMSE | R² | Macro MAE |
+|---|---:|---:|---:|---:|
+| Günlük minimum | 13.30 | 48.69 | 0.951 | 16.36 |
+| Günlük maksimum | 15.03 | 55.48 | 0.957 | 18.99 |
+| Haftalık minimum | 16.80 | 57.47 | 0.891 | 19.61 |
+| Haftalık maksimum | 19.64 | 66.61 | 0.907 | 23.05 |
+| Aylık minimum | 36.70 | 136.43 | 0.239 | 50.15 |
+| Aylık maksimum | 29.26 | 72.77 | 0.788 | 39.20 |
+
+Hata birimi TL/kg. Yön tahmininde tarihsel Macro F1 / Accuracy kısa vade 0,4946 / 0,5185, hafta 0,4362 / 0,5313, ay 0,4591 / 0,5761. Sabit K-Means için Silhouette 0,335, Davies–Bouldin 1,144, Calinski–Harabasz 50,557. Kayan pencerede ARI 0,068. Baseline üstünlükleri ve kapsam farkları [sonuç sayfasında](docs/MODEL_RESULTS.md).
+
+```mermaid
+flowchart LR
+    S[HAL ve kur kaynakları] --> C[Veri toplama] --> Q[Doğrulama]
+    Q --> P[Ön işleme ve özellikler]
+    P --> M[Fiyat, yön ve kümeleme]
+    M --> I[Ortak tahmin motoru] --> SQ[SQLite] --> A[FastAPI] --> F[Harici frontend]
+```
+
+app/ API, automation/ veri güncelleme, common/ ortak altyapı, regression/, classification/ ve clustering/ deney kaynakları, configs/ tarifler ve reports/ özet kanıtlardır. Arayüz ayrı geliştirilir. Python 3.12 kurulum ve kullanım adımları [yeniden üretim rehberinde](docs/REPRODUCIBILITY.md). Eğitim giriş noktası `python -m common.training.cli --help`. Tam eğitim ve tahmin için [onaylı veri ve çalışma artefaktları](docs/DATASET.md) gerekir.
+
+Aylık minimum hata, yatay sınıf başarısı, küme kararlılığı ve dış kaynağın gerçek yayın tarihi önemli sınırlılıklardır. Eski 2025–2026 veri dönemi retrospektiftir. Kalıcı scheduler kurulumu ve sonraki gerçek yayının otomatik etkinleştirilmesi operasyonel doğrulama bekler.
